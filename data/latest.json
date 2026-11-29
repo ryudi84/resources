@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:38:27.193Z",
+  "generatedAt": "2026-11-29T21:11:39.909Z",
   "retailers": [
     {
       "id": "tosho",
@@ -7,7 +7,7 @@
       "url": "https://toshoknifearts.com",
       "ok": true,
       "products": 1844,
-      "ms": 1364
+      "ms": 669
     },
     {
       "id": "knives-and-stones-au",
@@ -15,23 +15,23 @@
       "url": "https://knivesandstones.com.au",
       "ok": true,
       "products": 243,
-      "ms": 473
+      "ms": 452
     },
     {
       "id": "carbon-knife-co",
       "name": "Carbon Knife Co",
       "url": "https://carbonknifeco.com",
       "ok": true,
-      "products": 3177,
-      "ms": 1726
+      "products": 3176,
+      "ms": 1607
     },
     {
       "id": "strata",
       "name": "Strata Portland",
       "url": "https://strataportland.com",
       "ok": true,
-      "products": 3816,
-      "ms": 2382
+      "products": 3815,
+      "ms": 2317
     },
     {
       "id": "bernal",
@@ -39,7 +39,7 @@
       "url": "https://bernalcutlery.com",
       "ok": true,
       "products": 237,
-      "ms": 503
+      "ms": 541
     },
     {
       "id": "sugi",
@@ -47,7 +47,7 @@
       "url": "https://sugicutlery.com",
       "ok": true,
       "products": 2625,
-      "ms": 2266
+      "ms": 2018
     },
     {
       "id": "tokushu",
@@ -55,7 +55,7 @@
       "url": "https://tokushuknife.com",
       "ok": true,
       "products": 954,
-      "ms": 1297
+      "ms": 774
     },
     {
       "id": "sharp-knife-shop",
@@ -63,7 +63,7 @@
       "url": "https://sharpknifeshop.com",
       "ok": true,
       "products": 344,
-      "ms": 374
+      "ms": 445
     },
     {
       "id": "knifewear",
@@ -71,7 +71,7 @@
       "url": "https://knifewear.com",
       "ok": true,
       "products": 249,
-      "ms": 296
+      "ms": 140
     },
     {
       "id": "district-cutlery",
@@ -79,7 +79,7 @@
       "url": "https://www.districtcutlery.com",
       "ok": true,
       "products": 417,
-      "ms": 602
+      "ms": 310
     },
     {
       "id": "coutelier",
@@ -87,7 +87,7 @@
       "url": "https://couteliernola.com",
       "ok": true,
       "products": 889,
-      "ms": 1023
+      "ms": 867
     },
     {
       "id": "eating-tools",
@@ -95,7 +95,7 @@
       "url": "https://www.eatingtools.com",
       "ok": true,
       "products": 1067,
-      "ms": 1952
+      "ms": 1339
     },
     {
       "id": "modern-cooking",
@@ -103,7 +103,7 @@
       "url": "https://www.moderncooking.com",
       "ok": true,
       "products": 507,
-      "ms": 907
+      "ms": 1271
     },
     {
       "id": "tetogi",
@@ -111,7 +111,7 @@
       "url": "https://tetogi.com",
       "ok": true,
       "products": 2164,
-      "ms": 1625
+      "ms": 1636
     },
     {
       "id": "oishya",
@@ -119,7 +119,7 @@
       "url": "https://oishya.com",
       "ok": true,
       "products": 53,
-      "ms": 7318
+      "ms": 6983
     },
     {
       "id": "ai-and-om",
@@ -127,7 +127,7 @@
       "url": "https://aiandomknives.com",
       "ok": true,
       "products": 1012,
-      "ms": 1435
+      "ms": 1212
     },
     {
       "id": "town-cutler",
@@ -135,7 +135,7 @@
       "url": "https://www.towncutler.com",
       "ok": true,
       "products": 203,
-      "ms": 353
+      "ms": 250
     },
     {
       "id": "homebutcher",
@@ -143,7 +143,7 @@
       "url": "https://homebutcher.com",
       "ok": true,
       "products": 1134,
-      "ms": 923
+      "ms": 1010
     },
     {
       "id": "kitchen-provisions",
@@ -151,7 +151,7 @@
       "url": "https://www.kitchenprovisions.co.uk",
       "ok": true,
       "products": 301,
-      "ms": 652
+      "ms": 1040
     },
     {
       "id": "bryan-raquin-direct",
@@ -159,15 +159,15 @@
       "url": "https://www.bryanraquin.com",
       "ok": true,
       "products": 80,
-      "ms": 1280
+      "ms": 785
     },
     {
       "id": "jns",
       "name": "Japanese Natural Stones (JNS)",
       "url": "https://www.japanesenaturalstones.com",
       "ok": true,
-      "products": 6709,
-      "ms": 36809
+      "products": 6711,
+      "ms": 38328
     },
     {
       "id": "hitohira-japan-com",
@@ -175,7 +175,7 @@
       "url": "https://hitohira-japan.com",
       "ok": true,
       "products": 6143,
-      "ms": 4373
+      "ms": 4915
     },
     {
       "id": "shirasagistore-com",
@@ -183,7 +183,7 @@
       "url": "https://shirasagistore.com",
       "ok": true,
       "products": 1603,
-      "ms": 37333
+      "ms": 41438
     },
     {
       "id": "staysharpmtl-com",
@@ -191,7 +191,7 @@
       "url": "https://staysharpmtl.com",
       "ok": true,
       "products": 2039,
-      "ms": 1346
+      "ms": 1768
     },
     {
       "id": "bernalcutleryshop-com",
@@ -200,7 +200,7 @@
       "ok": false,
       "error": "fetch failed",
       "products": 0,
-      "ms": 4644
+      "ms": 4661
     },
     {
       "id": "curacook-com",
@@ -208,7 +208,7 @@
       "url": "https://curacook.com",
       "ok": true,
       "products": 2293,
-      "ms": 47362
+      "ms": 52937
     }
   ],
   "hits": [
@@ -6730,8 +6730,8 @@
         "handle": "bca-hhw2-05-ba135",
         "url": "https://hitohira-japan.com/products/bca-hhw2-05-ba135",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC06910_1a703588-0699-43ae-a157-658e1cbdfdd2.jpg?v=1660985236",
-        "priceMin": 183,
-        "priceMax": 183,
+        "priceMin": 184,
+        "priceMax": 184,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7054,8 +7054,8 @@
         "handle": "bca-b1su-45-ga210",
         "url": "https://hitohira-japan.com/products/bca-b1su-45-ga210",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC03563_d2274875-dba9-455b-8ff5-598a12677755.jpg?v=1649746983",
-        "priceMin": 493,
-        "priceMax": 493,
+        "priceMin": 494,
+        "priceMax": 494,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7126,8 +7126,8 @@
         "handle": "bca-s3su-06-ga270",
         "url": "https://hitohira-japan.com/products/bca-s3su-06-ga270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC03537_760d59c6-6f60-40e1-b9c9-a29e41e37c82.jpg?v=1649746848",
-        "priceMin": 610,
-        "priceMax": 610,
+        "priceMin": 611,
+        "priceMax": 611,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7267,8 +7267,8 @@
         "handle": "bca-w2hon-05-fa240",
         "url": "https://hitohira-japan.com/products/bca-w2hon-05-fa240",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02541_deb3d1c5-891b-49c1-ae04-f0aac948907c.jpg?v=1647499695",
-        "priceMin": 1588,
-        "priceMax": 1588,
+        "priceMin": 1589,
+        "priceMax": 1589,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7987,8 +7987,8 @@
         "handle": "bca-s3su-06-fa210",
         "url": "https://hitohira-japan.com/products/bca-s3su-06-fa210",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC07104_f4f6d7d4-1271-4002-8070-4689c96ea6d9.jpg?v=1647021476",
-        "priceMin": 537,
-        "priceMax": 537,
+        "priceMin": 538,
+        "priceMax": 538,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8095,8 +8095,8 @@
         "handle": "bca-sbb2-05-ba135",
         "url": "https://hitohira-japan.com/products/bca-sbb2-05-ba135",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08017_9045de7f-61d2-4def-b3b5-821161ee4285.jpg?v=1647022755",
-        "priceMin": 299,
-        "priceMax": 299,
+        "priceMin": 300,
+        "priceMax": 300,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8166,8 +8166,8 @@
         "handle": "bca-w2hon-04-fa270",
         "url": "https://hitohira-japan.com/products/bca-w2hon-04-fa270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08095_a4bc9ca5-c7e6-4797-9cb3-99ad22683766.jpg?v=1647022874",
-        "priceMin": 1795,
-        "priceMax": 1795,
+        "priceMin": 1796,
+        "priceMax": 1796,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8346,8 +8346,8 @@
         "handle": "bca-s3su-05-ca180",
         "url": "https://hitohira-japan.com/products/bca-s3su-05-ca180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC01311_3b124bea-7153-4de1-93a3-c5469fcb0407.jpg?v=1647027402",
-        "priceMin": 464,
-        "priceMax": 464,
+        "priceMin": 465,
+        "priceMax": 465,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8418,8 +8418,8 @@
         "handle": "bca-w2hh-05-ga270",
         "url": "https://hitohira-japan.com/products/bca-w2hh-05-ga270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02389_0ce8c12e-84bd-41b1-a631-2462170a9921.jpg?v=1647028914",
-        "priceMin": 296,
-        "priceMax": 296,
+        "priceMin": 297,
+        "priceMax": 297,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8634,8 +8634,8 @@
         "handle": "bca-s3su-thin-06-fa210",
         "url": "https://hitohira-japan.com/products/bca-s3su-thin-06-fa210",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC05534_1ea71be0-0b3c-4c74-bb5a-8c03c52ade2d.jpg?v=1647033022",
-        "priceMin": 668,
-        "priceMax": 668,
+        "priceMin": 669,
+        "priceMax": 669,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8742,8 +8742,8 @@
         "handle": "bca-b1su-04-ga300",
         "url": "https://hitohira-japan.com/products/bca-b1su-04-ga300",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC06802_72885620-62b5-4158-beaa-5d941c36dbe7.jpg?v=1647034728",
-        "priceMin": 775,
-        "priceMax": 775,
+        "priceMin": 776,
+        "priceMax": 776,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
