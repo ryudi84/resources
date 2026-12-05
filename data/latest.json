@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:24:40.634Z",
+  "generatedAt": "2026-12-05T01:51:47.761Z",
   "retailers": [
     {
       "id": "tosho",
@@ -7,7 +7,7 @@
       "url": "https://toshoknifearts.com",
       "ok": true,
       "products": 1847,
-      "ms": 771
+      "ms": 1089
     },
     {
       "id": "knives-and-stones-au",
@@ -15,15 +15,15 @@
       "url": "https://knivesandstones.com.au",
       "ok": true,
       "products": 242,
-      "ms": 545
+      "ms": 513
     },
     {
       "id": "carbon-knife-co",
       "name": "Carbon Knife Co",
       "url": "https://carbonknifeco.com",
       "ok": true,
-      "products": 3186,
-      "ms": 2723
+      "products": 3189,
+      "ms": 3116
     },
     {
       "id": "strata",
@@ -31,15 +31,15 @@
       "url": "https://strataportland.com",
       "ok": true,
       "products": 3806,
-      "ms": 2750
+      "ms": 4280
     },
     {
       "id": "bernal",
       "name": "Bernal Cutlery",
       "url": "https://bernalcutlery.com",
       "ok": true,
-      "products": 5102,
-      "ms": 3474
+      "products": 5120,
+      "ms": 4892
     },
     {
       "id": "sugi",
@@ -47,7 +47,7 @@
       "url": "https://sugicutlery.com",
       "ok": true,
       "products": 2624,
-      "ms": 2653
+      "ms": 4543
     },
     {
       "id": "tokushu",
@@ -55,15 +55,15 @@
       "url": "https://tokushuknife.com",
       "ok": true,
       "products": 955,
-      "ms": 783
+      "ms": 1694
     },
     {
       "id": "sharp-knife-shop",
       "name": "Sharp Knife Shop",
       "url": "https://sharpknifeshop.com",
       "ok": true,
-      "products": 342,
-      "ms": 486
+      "products": 340,
+      "ms": 428
     },
     {
       "id": "knifewear",
@@ -71,7 +71,7 @@
       "url": "https://knifewear.com",
       "ok": true,
       "products": 249,
-      "ms": 143
+      "ms": 284
     },
     {
       "id": "district-cutlery",
@@ -79,23 +79,23 @@
       "url": "https://www.districtcutlery.com",
       "ok": true,
       "products": 414,
-      "ms": 475
+      "ms": 473
     },
     {
       "id": "coutelier",
       "name": "Coutelier NOLA",
       "url": "https://couteliernola.com",
       "ok": true,
-      "products": 1077,
-      "ms": 1136
+      "products": 1078,
+      "ms": 861
     },
     {
       "id": "eating-tools",
       "name": "Eating Tools",
       "url": "https://www.eatingtools.com",
       "ok": true,
-      "products": 1074,
-      "ms": 1825
+      "products": 1076,
+      "ms": 2060
     },
     {
       "id": "modern-cooking",
@@ -103,7 +103,7 @@
       "url": "https://www.moderncooking.com",
       "ok": true,
       "products": 507,
-      "ms": 1256
+      "ms": 1554
     },
     {
       "id": "tetogi",
@@ -111,7 +111,7 @@
       "url": "https://tetogi.com",
       "ok": true,
       "products": 2164,
-      "ms": 1747
+      "ms": 1528
     },
     {
       "id": "oishya",
@@ -119,7 +119,7 @@
       "url": "https://oishya.com",
       "ok": true,
       "products": 53,
-      "ms": 7201
+      "ms": 6834
     },
     {
       "id": "ai-and-om",
@@ -127,7 +127,7 @@
       "url": "https://aiandomknives.com",
       "ok": true,
       "products": 1013,
-      "ms": 1186
+      "ms": 1200
     },
     {
       "id": "town-cutler",
@@ -135,7 +135,7 @@
       "url": "https://www.towncutler.com",
       "ok": true,
       "products": 203,
-      "ms": 314
+      "ms": 283
     },
     {
       "id": "homebutcher",
@@ -143,7 +143,7 @@
       "url": "https://homebutcher.com",
       "ok": true,
       "products": 1134,
-      "ms": 1118
+      "ms": 1108
     },
     {
       "id": "kitchen-provisions",
@@ -151,7 +151,7 @@
       "url": "https://www.kitchenprovisions.co.uk",
       "ok": true,
       "products": 313,
-      "ms": 1191
+      "ms": 1049
     },
     {
       "id": "bryan-raquin-direct",
@@ -159,7 +159,7 @@
       "url": "https://www.bryanraquin.com",
       "ok": true,
       "products": 80,
-      "ms": 796
+      "ms": 446
     },
     {
       "id": "jns",
@@ -167,7 +167,7 @@
       "url": "https://www.japanesenaturalstones.com",
       "ok": true,
       "products": 6722,
-      "ms": 39601
+      "ms": 38134
     },
     {
       "id": "hitohira-japan-com",
@@ -175,7 +175,7 @@
       "url": "https://hitohira-japan.com",
       "ok": true,
       "products": 6143,
-      "ms": 8163
+      "ms": 8000
     },
     {
       "id": "shirasagistore-com",
@@ -183,7 +183,7 @@
       "url": "https://shirasagistore.com",
       "ok": true,
       "products": 1637,
-      "ms": 41018
+      "ms": 47794
     },
     {
       "id": "staysharpmtl-com",
@@ -191,7 +191,7 @@
       "url": "https://staysharpmtl.com",
       "ok": true,
       "products": 2039,
-      "ms": 1606
+      "ms": 4397
     },
     {
       "id": "bernalcutleryshop-com",
@@ -200,7 +200,7 @@
       "ok": false,
       "error": "fetch failed",
       "products": 0,
-      "ms": 4658
+      "ms": 4594
     },
     {
       "id": "curacook-com",
@@ -208,7 +208,7 @@
       "url": "https://curacook.com",
       "ok": true,
       "products": 2293,
-      "ms": 52171
+      "ms": 48209
     }
   ],
   "hits": [
@@ -227,8 +227,8 @@
         "handle": "/jns-raquin-collab-bunka-190mm-sc125/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-bunka-190mm-sc125/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7547/79604/P1420438__16309.1777817606.jpg",
-        "priceMin": 1012.9,
-        "priceMax": 1012.9,
+        "priceMin": 1014.3,
+        "priceMax": 1014.3,
         "available": true,
         "variantsAvailable": 1,
         "variantsTotal": 1
@@ -2442,8 +2442,8 @@
         "handle": "/jns-raquin-collab-gyuto-220mm-145sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-gyuto-220mm-145sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7103/75896/P1370985__11973.1760173403.jpg",
-        "priceMin": 868.2,
-        "priceMax": 868.2,
+        "priceMin": 869.4,
+        "priceMax": 869.4,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2464,8 +2464,8 @@
         "handle": "/jns-raquin-collab-nakiri-155mm-145sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-nakiri-155mm-145sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7105/75916/P1380004__60356.1760173406.jpg",
-        "priceMin": 723.5,
-        "priceMax": 723.5,
+        "priceMin": 724.5,
+        "priceMax": 724.5,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2486,8 +2486,8 @@
         "handle": "/jns-raquin-collab-gyuto-220mm-white-1/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-gyuto-220mm-white-1/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7187/76591/P1380809__94259.1760792889.jpg",
-        "priceMin": 1012.9,
-        "priceMax": 1012.9,
+        "priceMin": 1014.3,
+        "priceMax": 1014.3,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2508,8 +2508,8 @@
         "handle": "/jns-raquin-collab-nakiri-210mm-white-1/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-nakiri-210mm-white-1/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7188/76598/P1380818__77406.1760793046.jpg",
-        "priceMin": 1157.6,
-        "priceMax": 1157.6,
+        "priceMin": 1159.2,
+        "priceMax": 1159.2,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2530,8 +2530,8 @@
         "handle": "/jns-raquin-collab-gyuto-230mm-145sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-gyuto-230mm-145sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7314/77672/P1400063__26964.1765986886.jpg",
-        "priceMin": 1157.6,
-        "priceMax": 1157.6,
+        "priceMin": 1159.2,
+        "priceMax": 1159.2,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2552,8 +2552,8 @@
         "handle": "/jns-raquin-collab-gyuto-265mm-145sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-gyuto-265mm-145sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7394/78332/P1400895__02391.1770822023.jpg",
-        "priceMin": 2025.8,
-        "priceMax": 2025.8,
+        "priceMin": 2028.6,
+        "priceMax": 2028.6,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2574,8 +2574,8 @@
         "handle": "/jns-raquin-collab-butcher-200mm-white-1/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-butcher-200mm-white-1/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7395/78349/P1400907__32151.1770911452.jpg",
-        "priceMin": 1012.9,
-        "priceMax": 1012.9,
+        "priceMin": 1014.3,
+        "priceMax": 1014.3,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2596,8 +2596,8 @@
         "handle": "/jns-raquin-collab-slicer-225mm-145sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-slicer-225mm-145sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7398/78382/P1400942__36280.1771086156.jpg",
-        "priceMin": 940.55,
-        "priceMax": 940.55,
+        "priceMin": 941.85,
+        "priceMax": 941.85,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2618,8 +2618,8 @@
         "handle": "/jns-raquin-collab-gyuto-235mm-125sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-gyuto-235mm-125sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7489/79075/P1410847__81343.1774022451.jpg",
-        "priceMin": 1157.6,
-        "priceMax": 1157.6,
+        "priceMin": 1159.2,
+        "priceMax": 1159.2,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2640,8 +2640,8 @@
         "handle": "/jns-raquin-collab-gyuto-205mm-145sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-gyuto-205mm-145sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7492/79109/P1410904__46700.1774191053.jpg",
-        "priceMin": 940.55,
-        "priceMax": 940.55,
+        "priceMin": 941.85,
+        "priceMax": 941.85,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2662,8 +2662,8 @@
         "handle": "/jns-raquin-collab-gyuto-230mm-white-1/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-gyuto-230mm-white-1/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7494/79137/P1410935__21298.1774362035.jpg",
-        "priceMin": 1157.6,
-        "priceMax": 1157.6,
+        "priceMin": 1159.2,
+        "priceMax": 1159.2,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2684,8 +2684,8 @@
         "handle": "/jns-raquin-collab-sujihiki-280mm-125sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-sujihiki-280mm-125sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7497/79171/P1410968__27691.1774542475.jpg",
-        "priceMin": 1302.3,
-        "priceMax": 1302.3,
+        "priceMin": 1304.1,
+        "priceMax": 1304.1,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2706,8 +2706,8 @@
         "handle": "/jns-raquin-collab-gyuto-250mm-145sc-laser/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-gyuto-250mm-145sc-laser/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7552/79660/P1000025__43446.1778080888.jpg",
-        "priceMin": 1157.6,
-        "priceMax": 1157.6,
+        "priceMin": 1159.2,
+        "priceMax": 1159.2,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2728,8 +2728,8 @@
         "handle": "/jns-raquin-collab-sujihiki-260mm-145sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-sujihiki-260mm-145sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7729/81205/P1001697__29600.1787412308.jpg",
-        "priceMin": 1012.9,
-        "priceMax": 1012.9,
+        "priceMin": 1014.3,
+        "priceMax": 1014.3,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2750,8 +2750,8 @@
         "handle": "/jns-raquin-collab-meat-saber-275mm-145sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-meat-saber-275mm-145sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7784/81640/P1002281__18354.1789226468.jpg",
-        "priceMin": 1302.3,
-        "priceMax": 1302.3,
+        "priceMin": 1304.1,
+        "priceMax": 1304.1,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2772,8 +2772,8 @@
         "handle": "/jns-raquin-collab-meat-saber-280mm-145sc/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-meat-saber-280mm-145sc/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7874/82450/P1003185__99362.1794067390.jpg",
-        "priceMin": 1374.65,
-        "priceMax": 1374.65,
+        "priceMin": 1376.55,
+        "priceMax": 1376.55,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2794,8 +2794,8 @@
         "handle": "/jns-x-raquin-collab-honyaki-gyutohiki-235mm-white-1/",
         "url": "https://www.japanesenaturalstones.com/jns-x-raquin-collab-honyaki-gyutohiki-235mm-white-1/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7875/82462/P1003199__06041.1794149676.jpg",
-        "priceMin": 1374.65,
-        "priceMax": 1374.65,
+        "priceMin": 1376.55,
+        "priceMax": 1376.55,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -2816,8 +2816,8 @@
         "handle": "/jns-raquin-collab-bunka-195mm-sc125/",
         "url": "https://www.japanesenaturalstones.com/jns-raquin-collab-bunka-195mm-sc125/",
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7885/82564/P1003309__59512.1794675516.jpg",
-        "priceMin": 868.2,
-        "priceMax": 868.2,
+        "priceMin": 869.4,
+        "priceMax": 869.4,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1
@@ -6915,8 +6915,8 @@
         "handle": "takada-no-hamono-white-1-suiboku-petty-135mm-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-white-1-suiboku-petty-135mm-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-white-1-suiboku-petty-135mm-wood-handle-958427.jpg?v=1763585075",
-        "priceMin": 267,
-        "priceMax": 267,
+        "priceMin": 266,
+        "priceMax": 266,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7144,8 +7144,8 @@
         "handle": "takada-no-hamono-blue-1-suiboku-gyuto-210mm-ho-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-blue-1-suiboku-gyuto-210mm-ho-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-blue-1-suiboku-gyuto-210mm-ho-wood-handle-603791.jpg?v=1763584937",
-        "priceMin": 403,
-        "priceMax": 403,
+        "priceMin": 402,
+        "priceMax": 402,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7429,8 +7429,8 @@
         "handle": "bca-w2su-05-ba135",
         "url": "https://hitohira-japan.com/products/bca-w2su-05-ba135",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC06894_de7c21b2-7f98-42d1-9aaf-495d716eed65.jpg?v=1660985210",
-        "priceMin": 277,
-        "priceMax": 277,
+        "priceMin": 276,
+        "priceMax": 276,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7573,8 +7573,8 @@
         "handle": "bca-b1su-06-fa270",
         "url": "https://hitohira-japan.com/products/bca-b1su-06-fa270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC04407_2a19f762-26e1-4e1b-9563-564dd357607b.jpg?v=1653552656",
-        "priceMin": 767,
-        "priceMax": 767,
+        "priceMin": 766,
+        "priceMax": 766,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7609,8 +7609,8 @@
         "handle": "bca-b1su-05-fa270",
         "url": "https://hitohira-japan.com/products/bca-b1su-05-fa270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC04390_dc3809c9-9369-4d35-845e-4b07fce7c781.jpg?v=1653552609",
-        "priceMin": 737,
-        "priceMax": 737,
+        "priceMin": 736,
+        "priceMax": 736,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7825,8 +7825,8 @@
         "handle": "bca-w2su-05-ca180",
         "url": "https://hitohira-japan.com/products/bca-w2su-05-ca180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC03525_cab6760d-589e-4bf3-b21f-cb345086f38f.jpg?v=1649746807",
-        "priceMin": 397,
-        "priceMax": 397,
+        "priceMin": 396,
+        "priceMax": 396,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7895,8 +7895,8 @@
         "handle": "bca-zzw2-04-fb180",
         "url": "https://hitohira-japan.com/products/bca-zzw2-04-fb180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02510_5ceb3fd6-1748-43a6-99b8-d75975b6d36a.jpg?v=1647499470",
-        "priceMin": 1732,
-        "priceMax": 1732,
+        "priceMin": 1731,
+        "priceMax": 1731,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7930,8 +7930,8 @@
         "handle": "bca-w2hon-05-fa240",
         "url": "https://hitohira-japan.com/products/bca-w2hon-05-fa240",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02541_deb3d1c5-891b-49c1-ae04-f0aac948907c.jpg?v=1647499695",
-        "priceMin": 1578,
-        "priceMax": 1578,
+        "priceMin": 1577,
+        "priceMax": 1577,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8038,8 +8038,8 @@
         "handle": "bca-sbb2-05-fa240",
         "url": "https://hitohira-japan.com/products/bca-sbb2-05-fa240",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC07163_53e3e26a-697b-483f-aea8-c2a12678527c.jpg?v=1647009821",
-        "priceMin": 574,
-        "priceMax": 574,
+        "priceMin": 573,
+        "priceMax": 573,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8218,8 +8218,8 @@
         "handle": "bca-sbrw2-06-fa240",
         "url": "https://hitohira-japan.com/products/bca-sbrw2-06-fa240",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC07108_ac0b599f-621b-4442-93d5-206a4b0e4bb2.jpg?v=1647009889",
-        "priceMin": 720,
-        "priceMax": 720,
+        "priceMin": 719,
+        "priceMax": 719,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8470,8 +8470,8 @@
         "handle": "bca-w2hh-05-oa",
         "url": "https://hitohira-japan.com/products/bca-w2hh-05-oa",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC03183_8e144b39-32ad-4368-a0eb-154236d0961b.jpg?v=1647016474",
-        "priceMin": 392,
-        "priceMax": 392,
+        "priceMin": 391,
+        "priceMax": 391,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8506,8 +8506,8 @@
         "handle": "bca-w2hhh-05-ca135",
         "url": "https://hitohira-japan.com/products/bca-w2hhh-05-ca135",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC03159_614a437f-1db1-4386-9b24-6c5d69835a8b.jpg?v=1647016445",
-        "priceMin": 399,
-        "priceMax": 399,
+        "priceMin": 398,
+        "priceMax": 398,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8973,8 +8973,8 @@
         "handle": "bca-sbb2-05-ca180",
         "url": "https://hitohira-japan.com/products/bca-sbb2-05-ca180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC09518_8daec171-3dbd-4bc7-8fe3-a9a1c0314206.jpg?v=1647025028",
-        "priceMin": 454,
-        "priceMax": 454,
+        "priceMin": 453,
+        "priceMax": 453,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9153,8 +9153,8 @@
         "handle": "bca-w2hh-05-cb170",
         "url": "https://hitohira-japan.com/products/bca-w2hh-05-cb170",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC03609_6372eead-56f5-4e67-8c4b-6834e8bdbb74.jpg?v=1647030621",
-        "priceMin": 399,
-        "priceMax": 399,
+        "priceMin": 398,
+        "priceMax": 398,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9441,8 +9441,8 @@
         "handle": "bca-w1su-05-ca180",
         "url": "https://hitohira-japan.com/products/bca-w1su-05-ca180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC06884_615e2d71-a043-495b-8cc5-3435b5cb0808.jpg?v=1647034820",
-        "priceMin": 477,
-        "priceMax": 477,
+        "priceMin": 476,
+        "priceMax": 476,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9621,8 +9621,8 @@
         "handle": "bca-w1su-05-fa270",
         "url": "https://hitohira-japan.com/products/bca-w1su-05-fa270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08127_749fa4ba-ea8c-49f1-a073-87d37d6d4927.jpg?v=1647036103",
-        "priceMin": 737,
-        "priceMax": 737,
+        "priceMin": 736,
+        "priceMax": 736,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9729,8 +9729,8 @@
         "handle": "bca-w1su-06-fa270",
         "url": "https://hitohira-japan.com/products/bca-w1su-06-fa270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08150_899a0e12-46f2-4bea-b00f-fffa99eba544.jpg?v=1647036117",
-        "priceMin": 767,
-        "priceMax": 767,
+        "priceMin": 766,
+        "priceMax": 766,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10053,8 +10053,8 @@
         "handle": "bca-b1su-05-ca180",
         "url": "https://hitohira-japan.com/products/bca-b1su-05-ca180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC00096_9c4a3c68-82bf-4ad1-88fd-295d57c471fa.jpg?v=1647038290",
-        "priceMin": 477,
-        "priceMax": 477,
+        "priceMin": 476,
+        "priceMax": 476,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10898,8 +10898,8 @@
         "handle": "takada-no-hamono-ginsan-suiboku-nakiri-180-mm-bois-rose",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-ginsan-suiboku-nakiri-180-mm-bois-rose",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/files/TakadanoHamonoGinsanSuibokuNakiri180mmBoisRose_1.jpg?v=1690401116",
-        "priceMin": 467,
-        "priceMax": 467,
+        "priceMin": 466,
+        "priceMax": 466,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10990,8 +10990,8 @@
         "handle": "takada-no-hamono-mizu-honyaki-shirogami-2-kiritsuke-gyuto-180mm-ebene",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-mizu-honyaki-shirogami-2-kiritsuke-gyuto-180mm-ebene",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/4A8792DD-1635-40E9-8E14-6D425BF0A346.jpg?v=1666798940",
-        "priceMin": 1076,
-        "priceMax": 1076,
+        "priceMin": 1075,
+        "priceMax": 1075,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11036,8 +11036,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-petty-135mm-bois-de-rose-extra-thin",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-silver-3-suiboku-petty-135mm-bois-de-rose-extra-thin",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/AFF0802F-6C8C-4484-AD8E-A2EE2415D5BE.jpg?v=1666798252",
-        "priceMin": 252,
-        "priceMax": 252,
+        "priceMin": 251,
+        "priceMax": 251,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11059,8 +11059,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-gyuto-210mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/7794206B-4930-4E57-B6F7-0131C44EB130.jpg?v=1666798243",
-        "priceMin": 363,
-        "priceMax": 363,
+        "priceMin": 362,
+        "priceMax": 362,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11289,8 +11289,8 @@
         "handle": "takada-no-hamono-shirogami-2-hh-bunka-170mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-shirogami-2-hh-bunka-170mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/55C03509-021C-41DF-8166-FF62F2AF9ABB.jpg?v=1666794465",
-        "priceMin": 259,
-        "priceMax": 259,
+        "priceMin": 258,
+        "priceMax": 258,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11312,8 +11312,8 @@
         "handle": "takada-no-hamono-shirogami-2-hh-sujihiki-270mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-shirogami-2-hh-sujihiki-270mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/D4E11635-C8AB-4664-BE39-A4215E6255AC.jpg?v=1666794310",
-        "priceMin": 277,
-        "priceMax": 277,
+        "priceMin": 276,
+        "priceMax": 276,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11806,8 +11806,8 @@
         "handle": "bca-sbb2-05-fa240",
         "url": "https://hitohira-japan.com/products/bca-sbb2-05-fa240",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC07163_53e3e26a-697b-483f-aea8-c2a12678527c.jpg?v=1647009821",
-        "priceMin": 574,
-        "priceMax": 574,
+        "priceMin": 573,
+        "priceMax": 573,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11842,8 +11842,8 @@
         "handle": "bca-sbrw2-06-fa240",
         "url": "https://hitohira-japan.com/products/bca-sbrw2-06-fa240",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC07108_ac0b599f-621b-4442-93d5-206a4b0e4bb2.jpg?v=1647009889",
-        "priceMin": 720,
-        "priceMax": 720,
+        "priceMin": 719,
+        "priceMax": 719,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
