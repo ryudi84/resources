@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:24:13.762Z",
+  "generatedAt": "2026-12-12T19:11:12.050Z",
   "retailers": [
     {
       "id": "tosho",
@@ -7,7 +7,7 @@
       "url": "https://toshoknifearts.com",
       "ok": true,
       "products": 1848,
-      "ms": 907
+      "ms": 2720
     },
     {
       "id": "knives-and-stones-au",
@@ -15,7 +15,7 @@
       "url": "https://knivesandstones.com.au",
       "ok": true,
       "products": 244,
-      "ms": 532
+      "ms": 480
     },
     {
       "id": "carbon-knife-co",
@@ -23,7 +23,7 @@
       "url": "https://carbonknifeco.com",
       "ok": true,
       "products": 3192,
-      "ms": 2190
+      "ms": 4443
     },
     {
       "id": "strata",
@@ -31,7 +31,7 @@
       "url": "https://strataportland.com",
       "ok": true,
       "products": 3815,
-      "ms": 3374
+      "ms": 4761
     },
     {
       "id": "bernal",
@@ -39,7 +39,7 @@
       "url": "https://bernalcutlery.com",
       "ok": true,
       "products": 5136,
-      "ms": 4069
+      "ms": 5934
     },
     {
       "id": "sugi",
@@ -47,7 +47,7 @@
       "url": "https://sugicutlery.com",
       "ok": true,
       "products": 2626,
-      "ms": 2726
+      "ms": 3640
     },
     {
       "id": "tokushu",
@@ -55,15 +55,15 @@
       "url": "https://tokushuknife.com",
       "ok": true,
       "products": 955,
-      "ms": 856
+      "ms": 3528
     },
     {
       "id": "sharp-knife-shop",
       "name": "Sharp Knife Shop",
       "url": "https://sharpknifeshop.com",
       "ok": true,
-      "products": 333,
-      "ms": 488
+      "products": 331,
+      "ms": 583
     },
     {
       "id": "knifewear",
@@ -71,7 +71,7 @@
       "url": "https://knifewear.com",
       "ok": true,
       "products": 249,
-      "ms": 167
+      "ms": 308
     },
     {
       "id": "district-cutlery",
@@ -79,15 +79,15 @@
       "url": "https://www.districtcutlery.com",
       "ok": true,
       "products": 416,
-      "ms": 1000
+      "ms": 661
     },
     {
       "id": "coutelier",
       "name": "Coutelier NOLA",
       "url": "https://couteliernola.com",
       "ok": true,
-      "products": 1127,
-      "ms": 1235
+      "products": 1128,
+      "ms": 1049
     },
     {
       "id": "eating-tools",
@@ -95,7 +95,7 @@
       "url": "https://www.eatingtools.com",
       "ok": true,
       "products": 1084,
-      "ms": 1456
+      "ms": 2033
     },
     {
       "id": "modern-cooking",
@@ -103,7 +103,7 @@
       "url": "https://www.moderncooking.com",
       "ok": true,
       "products": 507,
-      "ms": 1052
+      "ms": 1253
     },
     {
       "id": "tetogi",
@@ -111,7 +111,7 @@
       "url": "https://tetogi.com",
       "ok": true,
       "products": 2177,
-      "ms": 1981
+      "ms": 3974
     },
     {
       "id": "oishya",
@@ -119,7 +119,7 @@
       "url": "https://oishya.com",
       "ok": true,
       "products": 53,
-      "ms": 6846
+      "ms": 6948
     },
     {
       "id": "ai-and-om",
@@ -127,7 +127,7 @@
       "url": "https://aiandomknives.com",
       "ok": true,
       "products": 1014,
-      "ms": 1013
+      "ms": 2631
     },
     {
       "id": "town-cutler",
@@ -135,7 +135,7 @@
       "url": "https://www.towncutler.com",
       "ok": true,
       "products": 203,
-      "ms": 377
+      "ms": 265
     },
     {
       "id": "homebutcher",
@@ -143,15 +143,15 @@
       "url": "https://homebutcher.com",
       "ok": true,
       "products": 1134,
-      "ms": 1246
+      "ms": 1347
     },
     {
       "id": "kitchen-provisions",
       "name": "Kitchen Provisions",
       "url": "https://www.kitchenprovisions.co.uk",
       "ok": true,
-      "products": 309,
-      "ms": 1055
+      "products": 306,
+      "ms": 765
     },
     {
       "id": "bryan-raquin-direct",
@@ -159,23 +159,23 @@
       "url": "https://www.bryanraquin.com",
       "ok": true,
       "products": 80,
-      "ms": 890
+      "ms": 650
     },
     {
       "id": "jns",
       "name": "Japanese Natural Stones (JNS)",
       "url": "https://www.japanesenaturalstones.com",
       "ok": true,
-      "products": 6734,
-      "ms": 40076
+      "products": 6735,
+      "ms": 40661
     },
     {
       "id": "hitohira-japan-com",
       "name": "hitohira-japan.com",
       "url": "https://hitohira-japan.com",
       "ok": true,
-      "products": 6143,
-      "ms": 6841
+      "products": 6142,
+      "ms": 7575
     },
     {
       "id": "shirasagistore-com",
@@ -183,7 +183,7 @@
       "url": "https://shirasagistore.com",
       "ok": true,
       "products": 1629,
-      "ms": 37393
+      "ms": 39127
     },
     {
       "id": "staysharpmtl-com",
@@ -191,7 +191,7 @@
       "url": "https://staysharpmtl.com",
       "ok": true,
       "products": 2039,
-      "ms": 2321
+      "ms": 4567
     },
     {
       "id": "bernalcutleryshop-com",
@@ -200,7 +200,7 @@
       "ok": false,
       "error": "fetch failed",
       "products": 0,
-      "ms": 4625
+      "ms": 4632
     },
     {
       "id": "curacook-com",
@@ -208,7 +208,7 @@
       "url": "https://curacook.com",
       "ok": true,
       "products": 2293,
-      "ms": 47486
+      "ms": 51422
     }
   ],
   "hits": [
