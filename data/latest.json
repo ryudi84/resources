@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:44:27.068Z",
+  "generatedAt": "2026-12-18T09:02:14.207Z",
   "retailers": [
     {
       "id": "tosho",
@@ -7,7 +7,7 @@
       "url": "https://toshoknifearts.com",
       "ok": true,
       "products": 1858,
-      "ms": 896
+      "ms": 828
     },
     {
       "id": "knives-and-stones-au",
@@ -15,7 +15,7 @@
       "url": "https://knivesandstones.com.au",
       "ok": true,
       "products": 244,
-      "ms": 347
+      "ms": 564
     },
     {
       "id": "carbon-knife-co",
@@ -23,7 +23,7 @@
       "url": "https://carbonknifeco.com",
       "ok": true,
       "products": 3185,
-      "ms": 1943
+      "ms": 2186
     },
     {
       "id": "strata",
@@ -31,7 +31,7 @@
       "url": "https://strataportland.com",
       "ok": true,
       "products": 3818,
-      "ms": 2734
+      "ms": 3520
     },
     {
       "id": "bernal",
@@ -39,7 +39,7 @@
       "url": "https://bernalcutlery.com",
       "ok": true,
       "products": 5144,
-      "ms": 3825
+      "ms": 3709
     },
     {
       "id": "sugi",
@@ -47,7 +47,7 @@
       "url": "https://sugicutlery.com",
       "ok": true,
       "products": 2626,
-      "ms": 2511
+      "ms": 3447
     },
     {
       "id": "tokushu",
@@ -55,15 +55,15 @@
       "url": "https://tokushuknife.com",
       "ok": true,
       "products": 955,
-      "ms": 943
+      "ms": 813
     },
     {
       "id": "sharp-knife-shop",
       "name": "Sharp Knife Shop",
       "url": "https://sharpknifeshop.com",
       "ok": true,
-      "products": 320,
-      "ms": 581
+      "products": 318,
+      "ms": 464
     },
     {
       "id": "knifewear",
@@ -71,7 +71,7 @@
       "url": "https://knifewear.com",
       "ok": true,
       "products": 249,
-      "ms": 148
+      "ms": 136
     },
     {
       "id": "district-cutlery",
@@ -79,7 +79,7 @@
       "url": "https://www.districtcutlery.com",
       "ok": true,
       "products": 349,
-      "ms": 790
+      "ms": 824
     },
     {
       "id": "coutelier",
@@ -87,7 +87,7 @@
       "url": "https://couteliernola.com",
       "ok": true,
       "products": 1137,
-      "ms": 1218
+      "ms": 900
     },
     {
       "id": "eating-tools",
@@ -95,7 +95,7 @@
       "url": "https://www.eatingtools.com",
       "ok": true,
       "products": 1092,
-      "ms": 1584
+      "ms": 2022
     },
     {
       "id": "modern-cooking",
@@ -103,7 +103,7 @@
       "url": "https://www.moderncooking.com",
       "ok": true,
       "products": 507,
-      "ms": 1292
+      "ms": 1245
     },
     {
       "id": "tetogi",
@@ -111,7 +111,7 @@
       "url": "https://tetogi.com",
       "ok": true,
       "products": 2177,
-      "ms": 1859
+      "ms": 1839
     },
     {
       "id": "oishya",
@@ -119,7 +119,7 @@
       "url": "https://oishya.com",
       "ok": true,
       "products": 53,
-      "ms": 7095
+      "ms": 7238
     },
     {
       "id": "ai-and-om",
@@ -127,7 +127,7 @@
       "url": "https://aiandomknives.com",
       "ok": true,
       "products": 1019,
-      "ms": 1119
+      "ms": 1108
     },
     {
       "id": "town-cutler",
@@ -135,7 +135,7 @@
       "url": "https://www.towncutler.com",
       "ok": true,
       "products": 203,
-      "ms": 307
+      "ms": 295
     },
     {
       "id": "homebutcher",
@@ -143,7 +143,7 @@
       "url": "https://homebutcher.com",
       "ok": true,
       "products": 1134,
-      "ms": 1076
+      "ms": 886
     },
     {
       "id": "kitchen-provisions",
@@ -151,7 +151,7 @@
       "url": "https://www.kitchenprovisions.co.uk",
       "ok": true,
       "products": 294,
-      "ms": 1240
+      "ms": 1113
     },
     {
       "id": "bryan-raquin-direct",
@@ -159,7 +159,7 @@
       "url": "https://www.bryanraquin.com",
       "ok": true,
       "products": 80,
-      "ms": 640
+      "ms": 994
     },
     {
       "id": "jns",
@@ -167,7 +167,7 @@
       "url": "https://www.japanesenaturalstones.com",
       "ok": true,
       "products": 6735,
-      "ms": 35591
+      "ms": 35894
     },
     {
       "id": "hitohira-japan-com",
@@ -175,7 +175,7 @@
       "url": "https://hitohira-japan.com",
       "ok": true,
       "products": 6143,
-      "ms": 5049
+      "ms": 4776
     },
     {
       "id": "shirasagistore-com",
@@ -183,7 +183,7 @@
       "url": "https://shirasagistore.com",
       "ok": true,
       "products": 1635,
-      "ms": 39251
+      "ms": 36026
     },
     {
       "id": "staysharpmtl-com",
@@ -191,7 +191,7 @@
       "url": "https://staysharpmtl.com",
       "ok": true,
       "products": 2040,
-      "ms": 1870
+      "ms": 2003
     },
     {
       "id": "bernalcutleryshop-com",
@@ -200,7 +200,7 @@
       "ok": false,
       "error": "fetch failed",
       "products": 0,
-      "ms": 4641
+      "ms": 4669
     },
     {
       "id": "curacook-com",
@@ -208,7 +208,7 @@
       "url": "https://curacook.com",
       "ok": true,
       "products": 2293,
-      "ms": 50911
+      "ms": 50312
     }
   ],
   "hits": [
@@ -6582,8 +6582,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-gyuto-210mm-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-wood-handle-850909.jpg?v=1771519157",
-        "priceMin": 446,
-        "priceMax": 446,
+        "priceMin": 445,
+        "priceMax": 445,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -6646,8 +6646,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-sujihiki-270mm-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-silver-3-suiboku-sujihiki-270mm-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-silver-3-suiboku-sujihiki-270mm-wood-handle-884472.jpg?v=1763743175",
-        "priceMin": 540,
-        "priceMax": 540,
+        "priceMin": 539,
+        "priceMax": 539,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -6710,8 +6710,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-sujihiki-300mm-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-silver-3-suiboku-sujihiki-300mm-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-silver-3-suiboku-sujihiki-300mm-wood-handle-494170.jpg?v=1763742276",
-        "priceMin": 616,
-        "priceMax": 616,
+        "priceMin": 615,
+        "priceMax": 615,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -6904,8 +6904,8 @@
         "handle": "takada-no-hamono-white-1-suiboku-santoku-180mm-ho-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-white-1-suiboku-santoku-180mm-ho-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-white-1-suiboku-santoku-180mm-ho-wood-handle-814589.jpg?v=1763585085",
-        "priceMin": 364,
-        "priceMax": 364,
+        "priceMin": 363,
+        "priceMax": 363,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7035,8 +7035,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-petty-135mm-wood-act-extra-thin",
         "url": "https://tetogi.com/products/takada-no-hamono-silver-3-suiboku-petty-135mm-wood-act-extra-thin",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-silver-3-suiboku-petty-135mm-wood-handle-extra-thin-356956.jpg?v=1763585049",
-        "priceMin": 247,
-        "priceMax": 247,
+        "priceMin": 246,
+        "priceMax": 246,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7068,8 +7068,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-gyuto-240mm-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-silver-3-suiboku-gyuto-240mm-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-silver-3-suiboku-gyuto-240mm-wood-handle-827469.jpg?v=1763585037",
-        "priceMin": 522,
-        "priceMax": 522,
+        "priceMin": 521,
+        "priceMax": 521,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7101,8 +7101,8 @@
         "handle": "takada-no-hamono-blue-1-suiboku-santoku-180mm-ho-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-blue-1-suiboku-santoku-180mm-ho-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-blue-1-suiboku-santoku-180mm-ho-wood-handle-653939.jpg?v=1763585023",
-        "priceMin": 364,
-        "priceMax": 364,
+        "priceMin": 363,
+        "priceMax": 363,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7166,8 +7166,8 @@
         "handle": "takada-no-hamono-blue-1-suiboku-gyuto-210mm-ho-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-blue-1-suiboku-gyuto-210mm-ho-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-blue-1-suiboku-gyuto-210mm-ho-wood-handle-603791.jpg?v=1763584937",
-        "priceMin": 399,
-        "priceMax": 399,
+        "priceMin": 398,
+        "priceMax": 398,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7307,8 +7307,8 @@
         "handle": "bca-b1su-05-ga270",
         "url": "https://hitohira-japan.com/products/bca-b1su-05-ga270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC09391_01c3cc34-248b-44a2-8177-2f15bbed9520.jpg?v=1670226533",
-        "priceMin": 570,
-        "priceMax": 570,
+        "priceMin": 571,
+        "priceMax": 571,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7739,8 +7739,8 @@
         "handle": "bca-b1su-45-ga210",
         "url": "https://hitohira-japan.com/products/bca-b1su-45-ga210",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC03563_d2274875-dba9-455b-8ff5-598a12677755.jpg?v=1649746983",
-        "priceMin": 488,
-        "priceMax": 488,
+        "priceMin": 489,
+        "priceMax": 489,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7882,8 +7882,8 @@
         "handle": "bca-w2hon-04-fa210",
         "url": "https://hitohira-japan.com/products/bca-w2hon-04-fa210",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02524_a37a6ac4-e3f9-4d20-966a-d93918bba824.jpg?v=1647499608",
-        "priceMin": 1425,
-        "priceMax": 1425,
+        "priceMin": 1426,
+        "priceMax": 1426,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7917,8 +7917,8 @@
         "handle": "bca-zzw2-04-fb180",
         "url": "https://hitohira-japan.com/products/bca-zzw2-04-fb180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02510_5ceb3fd6-1748-43a6-99b8-d75975b6d36a.jpg?v=1647499470",
-        "priceMin": 1726,
-        "priceMax": 1726,
+        "priceMin": 1727,
+        "priceMax": 1727,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -7952,8 +7952,8 @@
         "handle": "bca-w2hon-05-fa240",
         "url": "https://hitohira-japan.com/products/bca-w2hon-05-fa240",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02541_deb3d1c5-891b-49c1-ae04-f0aac948907c.jpg?v=1647499695",
-        "priceMin": 1572,
-        "priceMax": 1572,
+        "priceMin": 1573,
+        "priceMax": 1573,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8096,8 +8096,8 @@
         "handle": "bca-sbb2-05-da",
         "url": "https://hitohira-japan.com/products/bca-sbb2-05-da",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC07050_25a77092-876d-4e16-b810-e9ca8a163498.jpg?v=1680519421",
-        "priceMin": 472,
-        "priceMax": 472,
+        "priceMin": 473,
+        "priceMax": 473,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8564,8 +8564,8 @@
         "handle": "bca-s3hh-05-ba135",
         "url": "https://hitohira-japan.com/products/bca-s3hh-05-ba135",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC05771_1062459b-9952-4957-9403-a4ae32d9855d.jpg?v=1647020015",
-        "priceMin": 199,
-        "priceMax": 199,
+        "priceMin": 200,
+        "priceMax": 200,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8600,8 +8600,8 @@
         "handle": "bca-s3su-05-fa240",
         "url": "https://hitohira-japan.com/products/bca-s3su-05-fa240",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC05944_d229e520-ccef-4d3a-87e8-3417c2ae1545.jpg?v=1647019999",
-        "priceMin": 574,
-        "priceMax": 574,
+        "priceMin": 575,
+        "priceMax": 575,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8636,8 +8636,8 @@
         "handle": "bca-s3su-05-fa210",
         "url": "https://hitohira-japan.com/products/bca-s3su-05-fa210",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC07109_05a1e4bb-f8ce-448c-ad48-38f20969b740.jpg?v=1647021460",
-        "priceMin": 507,
-        "priceMax": 507,
+        "priceMin": 508,
+        "priceMax": 508,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8780,8 +8780,8 @@
         "handle": "bca-sbb2-05-ba135",
         "url": "https://hitohira-japan.com/products/bca-sbb2-05-ba135",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08017_9045de7f-61d2-4def-b3b5-821161ee4285.jpg?v=1647022755",
-        "priceMin": 296,
-        "priceMax": 296,
+        "priceMin": 297,
+        "priceMax": 297,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8851,8 +8851,8 @@
         "handle": "bca-w2hon-04-fa270",
         "url": "https://hitohira-japan.com/products/bca-w2hon-04-fa270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08095_a4bc9ca5-c7e6-4797-9cb3-99ad22683766.jpg?v=1647022874",
-        "priceMin": 1777,
-        "priceMax": 1777,
+        "priceMin": 1778,
+        "priceMax": 1778,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9103,8 +9103,8 @@
         "handle": "bca-w2hh-05-ga270",
         "url": "https://hitohira-japan.com/products/bca-w2hh-05-ga270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02389_0ce8c12e-84bd-41b1-a631-2462170a9921.jpg?v=1647028914",
-        "priceMin": 293,
-        "priceMax": 293,
+        "priceMin": 294,
+        "priceMax": 294,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9427,8 +9427,8 @@
         "handle": "bca-b1su-04-ga300",
         "url": "https://hitohira-japan.com/products/bca-b1su-04-ga300",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC06802_72885620-62b5-4158-beaa-5d941c36dbe7.jpg?v=1647034728",
-        "priceMin": 767,
-        "priceMax": 767,
+        "priceMin": 768,
+        "priceMax": 768,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9571,8 +9571,8 @@
         "handle": "bca-w1su-06-fa210",
         "url": "https://hitohira-japan.com/products/bca-w1su-06-fa210",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08067_67c37a99-6340-4f9c-97a4-df7985b7694a.jpg?v=1647036042",
-        "priceMin": 545,
-        "priceMax": 545,
+        "priceMin": 546,
+        "priceMax": 546,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9679,8 +9679,8 @@
         "handle": "bca-w1su-06-da180",
         "url": "https://hitohira-japan.com/products/bca-w1su-06-da180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08109_480afdd0-4454-4265-829c-4197a41514a5.jpg?v=1647036083",
-        "priceMin": 514,
-        "priceMax": 514,
+        "priceMin": 515,
+        "priceMax": 515,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9715,8 +9715,8 @@
         "handle": "bca-w1su-05-da180",
         "url": "https://hitohira-japan.com/products/bca-w1su-05-da180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08090_3831c632-ac49-42c2-9e14-5b011f545ecf.jpg?v=1647036058",
-        "priceMin": 495,
-        "priceMax": 495,
+        "priceMin": 496,
+        "priceMax": 496,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -9895,8 +9895,8 @@
         "handle": "bca-b1hh-05-fa210",
         "url": "https://hitohira-japan.com/products/bca-b1hh-05-fa210",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08745_b07deb6e-222e-4a18-958f-0077ed302a88.jpg?v=1647036739",
-        "priceMin": 345,
-        "priceMax": 345,
+        "priceMin": 346,
+        "priceMax": 346,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10003,8 +10003,8 @@
         "handle": "bca-b1su-06-fa210",
         "url": "https://hitohira-japan.com/products/bca-b1su-06-fa210",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08776_601e8fd9-6c1b-43e4-9b6c-2264771ffe53.jpg?v=1647036807",
-        "priceMin": 545,
-        "priceMax": 545,
+        "priceMin": 546,
+        "priceMax": 546,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10183,8 +10183,8 @@
         "handle": "bca-b1su-06-da180",
         "url": "https://hitohira-japan.com/products/bca-b1su-06-da180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02165_f428f8ee-df90-4d79-a267-4024e0181168.jpg?v=1646025997",
-        "priceMin": 514,
-        "priceMax": 514,
+        "priceMin": 515,
+        "priceMax": 515,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10255,8 +10255,8 @@
         "handle": "bca-b1su-05-da180",
         "url": "https://hitohira-japan.com/products/bca-b1su-05-da180",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC02148_feeba126-b8c1-45af-a156-23a21a6fd9a8.jpg?v=1646025661",
-        "priceMin": 495,
-        "priceMax": 495,
+        "priceMin": 496,
+        "priceMax": 496,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10943,8 +10943,8 @@
         "handle": "takada-no-hamono-ginsan-hh-gyuto-210-mm-bois-de-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-ginsan-hh-gyuto-210-mm-bois-de-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/files/TakadanoHamonoGinsanHHGyuto210mmBoisdeHo_1.jpg?v=1690402437",
-        "priceMin": 305,
-        "priceMax": 305,
+        "priceMin": 304,
+        "priceMax": 304,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10989,8 +10989,8 @@
         "handle": "takada-no-hamono-aogami-1-hh-sujihiki-270mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-aogami-1-hh-sujihiki-270mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/3FF0A2F3-E6C0-4BF0-B379-D4F73C4B50FA.jpg?v=1666800887",
-        "priceMin": 305,
-        "priceMax": 305,
+        "priceMin": 304,
+        "priceMax": 304,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11081,8 +11081,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-gyuto-210mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/7794206B-4930-4E57-B6F7-0131C44EB130.jpg?v=1666798243",
-        "priceMin": 358,
-        "priceMax": 358,
+        "priceMin": 357,
+        "priceMax": 357,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11759,8 +11759,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-gyuto-240mm-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-silver-3-suiboku-gyuto-240mm-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-silver-3-suiboku-gyuto-240mm-wood-handle-827469.jpg?v=1763585037",
-        "priceMin": 522,
-        "priceMax": 522,
+        "priceMin": 521,
+        "priceMax": 521,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11900,8 +11900,8 @@
         "handle": "bca-s3su-05-fa240",
         "url": "https://hitohira-japan.com/products/bca-s3su-05-fa240",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC05944_d229e520-ccef-4d3a-87e8-3417c2ae1545.jpg?v=1647019999",
-        "priceMin": 574,
-        "priceMax": 574,
+        "priceMin": 575,
+        "priceMax": 575,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
