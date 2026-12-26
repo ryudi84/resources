@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:02:18.204Z",
+  "generatedAt": "2026-12-26T01:15:12.510Z",
   "retailers": [
     {
       "id": "tosho",
@@ -7,7 +7,7 @@
       "url": "https://toshoknifearts.com",
       "ok": true,
       "products": 1858,
-      "ms": 720
+      "ms": 2280
     },
     {
       "id": "knives-and-stones-au",
@@ -15,15 +15,15 @@
       "url": "https://knivesandstones.com.au",
       "ok": true,
       "products": 244,
-      "ms": 345
+      "ms": 663
     },
     {
       "id": "carbon-knife-co",
       "name": "Carbon Knife Co",
       "url": "https://carbonknifeco.com",
       "ok": true,
-      "products": 3189,
-      "ms": 2012
+      "products": 3188,
+      "ms": 5594
     },
     {
       "id": "strata",
@@ -31,7 +31,7 @@
       "url": "https://strataportland.com",
       "ok": true,
       "products": 3819,
-      "ms": 2741
+      "ms": 4568
     },
     {
       "id": "bernal",
@@ -39,7 +39,7 @@
       "url": "https://bernalcutlery.com",
       "ok": true,
       "products": 5163,
-      "ms": 3292
+      "ms": 10968
     },
     {
       "id": "sugi",
@@ -47,7 +47,7 @@
       "url": "https://sugicutlery.com",
       "ok": true,
       "products": 2628,
-      "ms": 1757
+      "ms": 5659
     },
     {
       "id": "tokushu",
@@ -55,15 +55,15 @@
       "url": "https://tokushuknife.com",
       "ok": true,
       "products": 955,
-      "ms": 824
+      "ms": 3180
     },
     {
       "id": "sharp-knife-shop",
       "name": "Sharp Knife Shop",
       "url": "https://sharpknifeshop.com",
       "ok": true,
-      "products": 301,
-      "ms": 379
+      "products": 300,
+      "ms": 885
     },
     {
       "id": "knifewear",
@@ -71,7 +71,7 @@
       "url": "https://knifewear.com",
       "ok": true,
       "products": 249,
-      "ms": 170
+      "ms": 595
     },
     {
       "id": "district-cutlery",
@@ -79,7 +79,7 @@
       "url": "https://www.districtcutlery.com",
       "ok": true,
       "products": 330,
-      "ms": 339
+      "ms": 676
     },
     {
       "id": "coutelier",
@@ -87,7 +87,7 @@
       "url": "https://couteliernola.com",
       "ok": true,
       "products": 1165,
-      "ms": 1212
+      "ms": 2578
     },
     {
       "id": "eating-tools",
@@ -95,7 +95,7 @@
       "url": "https://www.eatingtools.com",
       "ok": true,
       "products": 1098,
-      "ms": 931
+      "ms": 2065
     },
     {
       "id": "modern-cooking",
@@ -103,7 +103,7 @@
       "url": "https://www.moderncooking.com",
       "ok": true,
       "products": 508,
-      "ms": 801
+      "ms": 1680
     },
     {
       "id": "tetogi",
@@ -111,7 +111,7 @@
       "url": "https://tetogi.com",
       "ok": true,
       "products": 2177,
-      "ms": 1733
+      "ms": 3075
     },
     {
       "id": "oishya",
@@ -119,7 +119,7 @@
       "url": "https://oishya.com",
       "ok": true,
       "products": 53,
-      "ms": 7254
+      "ms": 6898
     },
     {
       "id": "ai-and-om",
@@ -127,7 +127,7 @@
       "url": "https://aiandomknives.com",
       "ok": true,
       "products": 1021,
-      "ms": 846
+      "ms": 4903
     },
     {
       "id": "town-cutler",
@@ -135,7 +135,7 @@
       "url": "https://www.towncutler.com",
       "ok": true,
       "products": 203,
-      "ms": 276
+      "ms": 453
     },
     {
       "id": "homebutcher",
@@ -143,7 +143,7 @@
       "url": "https://homebutcher.com",
       "ok": true,
       "products": 1133,
-      "ms": 1140
+      "ms": 1981
     },
     {
       "id": "kitchen-provisions",
@@ -151,7 +151,7 @@
       "url": "https://www.kitchenprovisions.co.uk",
       "ok": true,
       "products": 270,
-      "ms": 786
+      "ms": 1087
     },
     {
       "id": "bryan-raquin-direct",
@@ -159,7 +159,7 @@
       "url": "https://www.bryanraquin.com",
       "ok": true,
       "products": 80,
-      "ms": 878
+      "ms": 871
     },
     {
       "id": "jns",
@@ -167,7 +167,7 @@
       "url": "https://www.japanesenaturalstones.com",
       "ok": true,
       "products": 6735,
-      "ms": 35477
+      "ms": 34688
     },
     {
       "id": "hitohira-japan-com",
@@ -175,7 +175,7 @@
       "url": "https://hitohira-japan.com",
       "ok": true,
       "products": 6143,
-      "ms": 6743
+      "ms": 11915
     },
     {
       "id": "shirasagistore-com",
@@ -183,7 +183,7 @@
       "url": "https://shirasagistore.com",
       "ok": true,
       "products": 1637,
-      "ms": 37748
+      "ms": 43161
     },
     {
       "id": "staysharpmtl-com",
@@ -191,7 +191,7 @@
       "url": "https://staysharpmtl.com",
       "ok": true,
       "products": 2041,
-      "ms": 1519
+      "ms": 4278
     },
     {
       "id": "bernalcutleryshop-com",
@@ -200,7 +200,7 @@
       "ok": false,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "products": 0,
-      "ms": 5058
+      "ms": 5273
     },
     {
       "id": "curacook-com",
@@ -208,7 +208,7 @@
       "url": "https://curacook.com",
       "ok": true,
       "products": 2293,
-      "ms": 57971
+      "ms": 54207
     }
   ],
   "hits": [
@@ -3692,34 +3692,6 @@
         "retailerName": "Carbon Knife Co",
         "region": "US",
         "currency": "USD",
-        "title": "Takada no Hamono Suiboku Hanabi Ebony Nakiri 180mm",
-        "vendor": "Takada no Hamono",
-        "productType": "Knife",
-        "tags": [
-          "hamono",
-          "Hanabi",
-          "santoku",
-          "takada"
-        ],
-        "handle": "takada-no-hamono-hanabi-ebony-nakiri-180mm",
-        "url": "https://carbonknifeco.com/products/takada-no-hamono-hanabi-ebony-nakiri-180mm",
-        "imageUrl": "https://cdn.shopify.com/s/files/1/1354/6027/files/DSC7777.jpg?v=1790018006",
-        "priceMin": 750,
-        "priceMax": 750,
-        "available": false,
-        "variantsAvailable": 0,
-        "variantsTotal": 1,
-        "publishedAt": "2026-12-23T17:58:02-07:00"
-      }
-    },
-    {
-      "grailId": "takada-no-hamono",
-      "grailName": "Takada no Hamono (any knife)",
-      "listing": {
-        "retailerId": "carbon-knife-co",
-        "retailerName": "Carbon Knife Co",
-        "region": "US",
-        "currency": "USD",
         "title": "Takada no Hamono VG10 Suminagashi Gyuto 210mm",
         "vendor": "Takada no Hamono",
         "productType": "Knife",
@@ -6802,8 +6774,8 @@
         "handle": "takada-no-hamono-white-2-hh-bunka-180mm-ho-wood-handle-mukimono-kaku-type",
         "url": "https://tetogi.com/products/takada-no-hamono-white-2-hh-bunka-180mm-ho-wood-handle-mukimono-kaku-type",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-white-2-hh-bunka-180mm-ho-wood-handle-mukimono-kaku-type-199919.jpg?v=1763741521",
-        "priceMin": 257,
-        "priceMax": 257,
+        "priceMin": 258,
+        "priceMax": 258,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -8915,8 +8887,8 @@
         "handle": "bca-sbb2-05-fa270",
         "url": "https://hitohira-japan.com/products/bca-sbb2-05-fa270",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0002/6889/4261/products/DSC08083_7dec0d63-eb27-48ab-9012-c92c2271b6c9.jpg?v=1647022853",
-        "priceMin": 654,
-        "priceMax": 654,
+        "priceMin": 655,
+        "priceMax": 655,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
