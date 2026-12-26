@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:56:44.235Z",
+  "generatedAt": "2026-12-26T22:35:19.737Z",
   "retailers": [
     {
       "id": "tosho",
@@ -7,7 +7,7 @@
       "url": "https://toshoknifearts.com",
       "ok": true,
       "products": 1858,
-      "ms": 1357
+      "ms": 3137
     },
     {
       "id": "knives-and-stones-au",
@@ -15,7 +15,7 @@
       "url": "https://knivesandstones.com.au",
       "ok": true,
       "products": 244,
-      "ms": 729
+      "ms": 548
     },
     {
       "id": "carbon-knife-co",
@@ -23,7 +23,7 @@
       "url": "https://carbonknifeco.com",
       "ok": true,
       "products": 3188,
-      "ms": 4729
+      "ms": 6438
     },
     {
       "id": "strata",
@@ -31,7 +31,7 @@
       "url": "https://strataportland.com",
       "ok": true,
       "products": 3819,
-      "ms": 7334
+      "ms": 7042
     },
     {
       "id": "bernal",
@@ -39,7 +39,7 @@
       "url": "https://bernalcutlery.com",
       "ok": true,
       "products": 5166,
-      "ms": 9766
+      "ms": 10696
     },
     {
       "id": "sugi",
@@ -47,7 +47,7 @@
       "url": "https://sugicutlery.com",
       "ok": true,
       "products": 2628,
-      "ms": 7285
+      "ms": 6327
     },
     {
       "id": "tokushu",
@@ -55,7 +55,7 @@
       "url": "https://tokushuknife.com",
       "ok": true,
       "products": 955,
-      "ms": 3885
+      "ms": 5217
     },
     {
       "id": "sharp-knife-shop",
@@ -63,7 +63,7 @@
       "url": "https://sharpknifeshop.com",
       "ok": true,
       "products": 299,
-      "ms": 739
+      "ms": 717
     },
     {
       "id": "knifewear",
@@ -71,7 +71,7 @@
       "url": "https://knifewear.com",
       "ok": true,
       "products": 249,
-      "ms": 527
+      "ms": 673
     },
     {
       "id": "district-cutlery",
@@ -79,7 +79,7 @@
       "url": "https://www.districtcutlery.com",
       "ok": true,
       "products": 330,
-      "ms": 626
+      "ms": 568
     },
     {
       "id": "coutelier",
@@ -87,7 +87,7 @@
       "url": "https://couteliernola.com",
       "ok": true,
       "products": 1165,
-      "ms": 2684
+      "ms": 2065
     },
     {
       "id": "eating-tools",
@@ -95,7 +95,7 @@
       "url": "https://www.eatingtools.com",
       "ok": true,
       "products": 1101,
-      "ms": 2140
+      "ms": 1830
     },
     {
       "id": "modern-cooking",
@@ -103,7 +103,7 @@
       "url": "https://www.moderncooking.com",
       "ok": true,
       "products": 508,
-      "ms": 1812
+      "ms": 1845
     },
     {
       "id": "tetogi",
@@ -111,7 +111,7 @@
       "url": "https://tetogi.com",
       "ok": true,
       "products": 2177,
-      "ms": 3191
+      "ms": 3070
     },
     {
       "id": "oishya",
@@ -119,7 +119,7 @@
       "url": "https://oishya.com",
       "ok": true,
       "products": 53,
-      "ms": 7193
+      "ms": 7458
     },
     {
       "id": "ai-and-om",
@@ -127,7 +127,7 @@
       "url": "https://aiandomknives.com",
       "ok": true,
       "products": 1021,
-      "ms": 3838
+      "ms": 6905
     },
     {
       "id": "town-cutler",
@@ -135,7 +135,7 @@
       "url": "https://www.towncutler.com",
       "ok": true,
       "products": 203,
-      "ms": 472
+      "ms": 429
     },
     {
       "id": "homebutcher",
@@ -143,7 +143,7 @@
       "url": "https://homebutcher.com",
       "ok": true,
       "products": 1133,
-      "ms": 1501
+      "ms": 1783
     },
     {
       "id": "kitchen-provisions",
@@ -151,7 +151,7 @@
       "url": "https://www.kitchenprovisions.co.uk",
       "ok": true,
       "products": 266,
-      "ms": 1043
+      "ms": 1091
     },
     {
       "id": "bryan-raquin-direct",
@@ -159,7 +159,7 @@
       "url": "https://www.bryanraquin.com",
       "ok": true,
       "products": 80,
-      "ms": 623
+      "ms": 617
     },
     {
       "id": "jns",
@@ -167,7 +167,7 @@
       "url": "https://www.japanesenaturalstones.com",
       "ok": true,
       "products": 6735,
-      "ms": 35253
+      "ms": 33520
     },
     {
       "id": "hitohira-japan-com",
@@ -175,7 +175,7 @@
       "url": "https://hitohira-japan.com",
       "ok": true,
       "products": 6143,
-      "ms": 9347
+      "ms": 11508
     },
     {
       "id": "shirasagistore-com",
@@ -183,7 +183,7 @@
       "url": "https://shirasagistore.com",
       "ok": true,
       "products": 1643,
-      "ms": 37412
+      "ms": 39872
     },
     {
       "id": "staysharpmtl-com",
@@ -191,7 +191,7 @@
       "url": "https://staysharpmtl.com",
       "ok": true,
       "products": 2041,
-      "ms": 4824
+      "ms": 5354
     },
     {
       "id": "bernalcutleryshop-com",
@@ -200,16 +200,15 @@
       "ok": false,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "products": 0,
-      "ms": 5259
+      "ms": 5217
     },
     {
       "id": "curacook-com",
       "name": "curacook.com",
       "url": "https://curacook.com",
-      "ok": false,
-      "error": "The operation was aborted due to timeout",
-      "products": 0,
-      "ms": 64508
+      "ok": true,
+      "products": 2293,
+      "ms": 64353
     }
   ],
   "hits": [
@@ -230,6 +229,259 @@
         "imageUrl": "https://cdn11.bigcommerce.com/s-qblte8/images/stencil/500w/products/7547/79604/P1420438__16309.1777817606.jpg",
         "priceMin": 1003.1,
         "priceMax": 1003.1,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-no-hamono",
+      "grailName": "Takada no Hamono (any knife)",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Blue Steel 1 Suiboku Gyuto 240mm (9.4&#8243;) 50mm Wide Height at Heel with Ebony Handle",
+        "vendor": "",
+        "productType": "Carbon Steels Collections",
+        "tags": [],
+        "handle": "takada-blue-steel-1-suiboku-gyuto-240mm-9-4-50mm-wide-height-at-heel-with-ebony-handle",
+        "url": "https://curacook.com/takada-blue-steel-1-suiboku-gyuto-240mm-9-4-50mm-wide-height-at-heel-with-ebony-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/5097-takada-blue-steel-1-suiboku-gyuto-240mm-9-4-50mm-wide-height-at-heel-with-ebony-handle-1.webp",
+        "priceMin": 384,
+        "priceMax": 384,
+        "compareAtMax": 640,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-no-hamono",
+      "grailName": "Takada no Hamono (any knife)",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Ginsan Suiboku Gyuto 240mm (9.4&#8243;) with Ebony handle",
+        "vendor": "",
+        "productType": "Collections Free Shipping on Knives\\/Stones above $100 Purchase",
+        "tags": [],
+        "handle": "takada-ginsan-suiboku-gyuto-240mm-9-4-with-ebony-handle",
+        "url": "https://curacook.com/takada-ginsan-suiboku-gyuto-240mm-9-4-with-ebony-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/5095-takada-ginsan-suiboku-gyuto-240mm-9-4-with-ebony-handle-1.webp",
+        "priceMin": 366,
+        "priceMax": 366,
+        "compareAtMax": 610,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-no-hamono",
+      "grailName": "Takada no Hamono (any knife)",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Ginsan Suiboku Petty 135mm (5.3&#8243;) with Rosewood handle",
+        "vendor": "",
+        "productType": "Collections Free Shipping on Knives\\/Stones above $100 Purchase",
+        "tags": [],
+        "handle": "takada-ginsan-suiboku-petty-135mm-5-3-with-rosewood-handle",
+        "url": "https://curacook.com/takada-ginsan-suiboku-petty-135mm-5-3-with-rosewood-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/4860-takada-ginsan-suiboku-petty-135mm-5-3-with-rosewood-handle-1.webp",
+        "priceMin": 180,
+        "priceMax": 180,
+        "compareAtMax": 300,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-no-hamono",
+      "grailName": "Takada no Hamono (any knife)",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Blue Steel 1 Suiboku Petty 135mm (5.3&#8243;) with Rosewood handle",
+        "vendor": "",
+        "productType": "Carbon Steels Collections",
+        "tags": [],
+        "handle": "takada-blue-steel-1-suiboku-petty-135mm-5-3-with-rosewood-handle",
+        "url": "https://curacook.com/takada-blue-steel-1-suiboku-petty-135mm-5-3-with-rosewood-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/4859-takada-blue-steel-1-suiboku-petty-135mm-5-3-with-rosewood-handle-1.webp",
+        "priceMin": 201,
+        "priceMax": 201,
+        "compareAtMax": 335,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-no-hamono",
+      "grailName": "Takada no Hamono (any knife)",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Ginsan Suiboku Sujihiki 270mm (10.6&#8243;) with Rosewood Handle",
+        "vendor": "",
+        "productType": "Collections Free Shipping on Knives\\/Stones above $100 Purchase",
+        "tags": [],
+        "handle": "takada-ginsan-suiboku-sujihiki-270mm-10-6-with-rosewood-handle",
+        "url": "https://curacook.com/takada-ginsan-suiboku-sujihiki-270mm-10-6-with-rosewood-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/4772-takada-ginsan-suiboku-sujihiki-270mm-10-6-with-rosewood-handle-1.webp",
+        "priceMin": 352.8,
+        "priceMax": 352.8,
+        "compareAtMax": 588,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-no-hamono",
+      "grailName": "Takada no Hamono (any knife)",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Blue Steel 1 Suiboku Sujihiki 270mm (10.6&#8243;) with Rosewood handle",
+        "vendor": "",
+        "productType": "Collections Free Shipping on Knives\\/Stones above $100 Purchase",
+        "tags": [],
+        "handle": "takada-blue-steel-1-suiboku-sujihiki-270mm-10-6-with-rosewood-handle",
+        "url": "https://curacook.com/takada-blue-steel-1-suiboku-sujihiki-270mm-10-6-with-rosewood-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/4771-takada-blue-steel-1-suiboku-sujihiki-270mm-10-6-with-rosewood-handle-1.webp",
+        "priceMin": 350.4,
+        "priceMax": 350.4,
+        "compareAtMax": 584,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-no-hamono",
+      "grailName": "Takada no Hamono (any knife)",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Ginsan Suiboku Sujihiki 300mm (11.8&#8243;) with Rosewood Handle",
+        "vendor": "",
+        "productType": "Collections Free Shipping on Knives\\/Stones above $100 Purchase",
+        "tags": [],
+        "handle": "takada-ginsan-suiboku-sujihiki-300mm-11-8-with-rosewood-handle",
+        "url": "https://curacook.com/takada-ginsan-suiboku-sujihiki-300mm-11-8-with-rosewood-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/4742-takada-ginsan-suiboku-sujihiki-300mm-11-8-with-rosewood-handle-1.webp",
+        "priceMin": 397.8,
+        "priceMax": 397.8,
+        "compareAtMax": 663,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-no-hamono",
+      "grailName": "Takada no Hamono (any knife)",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Ginsan Clad Suiboku Nakiri 180mm (7.1&#8243;) with Rosewood handle",
+        "vendor": "",
+        "productType": "Collections Free Shipping on Knives\\/Stones above $100 Purchase",
+        "tags": [],
+        "handle": "takada-ginsan-clad-suiboku-nakiri-180mm-7-1-with-rosewood-handle",
+        "url": "https://curacook.com/takada-ginsan-clad-suiboku-nakiri-180mm-7-1-with-rosewood-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/4659-takada-ginsan-clad-suiboku-nakiri-180mm-7-1-with-rosewood-handle-1.webp",
+        "priceMin": 324,
+        "priceMax": 324,
+        "compareAtMax": 540,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-no-hamono",
+      "grailName": "Takada no Hamono (any knife)",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Blue Steel 1 Suiboku Nakiri 180mm (7.1&#8243;) with Rosewood handle",
+        "vendor": "",
+        "productType": "Carbon Steels Collections",
+        "tags": [],
+        "handle": "takada-blue-steel-1-suiboku-nakiri-180mm-7-1-with-rosewood-handle",
+        "url": "https://curacook.com/takada-blue-steel-1-suiboku-nakiri-180mm-7-1-with-rosewood-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/4658-takada-blue-steel-1-suiboku-nakiri-180mm-7-1-with-rosewood-handle-1.webp",
+        "priceMin": 336,
+        "priceMax": 336,
+        "compareAtMax": 560,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-suiboku-gyuto-240",
+      "grailName": "Takada no Hamono Suiboku Gyuto 240",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Blue Steel 1 Suiboku Gyuto 240mm (9.4&#8243;) 50mm Wide Height at Heel with Ebony Handle",
+        "vendor": "",
+        "productType": "Carbon Steels Collections",
+        "tags": [],
+        "handle": "takada-blue-steel-1-suiboku-gyuto-240mm-9-4-50mm-wide-height-at-heel-with-ebony-handle",
+        "url": "https://curacook.com/takada-blue-steel-1-suiboku-gyuto-240mm-9-4-50mm-wide-height-at-heel-with-ebony-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/5097-takada-blue-steel-1-suiboku-gyuto-240mm-9-4-50mm-wide-height-at-heel-with-ebony-handle-1.webp",
+        "priceMin": 384,
+        "priceMax": 384,
+        "compareAtMax": 640,
+        "salePct": 40,
+        "available": true,
+        "variantsAvailable": 1,
+        "variantsTotal": 1
+      }
+    },
+    {
+      "grailId": "takada-suiboku-gyuto-240",
+      "grailName": "Takada no Hamono Suiboku Gyuto 240",
+      "listing": {
+        "retailerId": "curacook-com",
+        "retailerName": "curacook.com",
+        "currency": "USD",
+        "title": "Takada Ginsan Suiboku Gyuto 240mm (9.4&#8243;) with Ebony handle",
+        "vendor": "",
+        "productType": "Collections Free Shipping on Knives\\/Stones above $100 Purchase",
+        "tags": [],
+        "handle": "takada-ginsan-suiboku-gyuto-240mm-9-4-with-ebony-handle",
+        "url": "https://curacook.com/takada-ginsan-suiboku-gyuto-240mm-9-4-with-ebony-handle/",
+        "imageUrl": "https://curacook.com/wp-content/uploads/2025/product/5095-takada-ginsan-suiboku-gyuto-240mm-9-4-with-ebony-handle-1.webp",
+        "priceMin": 366,
+        "priceMax": 366,
+        "compareAtMax": 610,
+        "salePct": 40,
         "available": true,
         "variantsAvailable": 1,
         "variantsTotal": 1
@@ -6330,8 +6582,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-gyuto-210mm-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-wood-handle-850909.jpg?v=1771519157",
-        "priceMin": 445,
-        "priceMax": 445,
+        "priceMin": 444,
+        "priceMax": 444,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
