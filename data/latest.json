@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:15:12.510Z",
+  "generatedAt": "2026-12-26T07:20:23.624Z",
   "retailers": [
     {
       "id": "tosho",
@@ -7,7 +7,7 @@
       "url": "https://toshoknifearts.com",
       "ok": true,
       "products": 1858,
-      "ms": 2280
+      "ms": 3663
     },
     {
       "id": "knives-and-stones-au",
@@ -15,7 +15,7 @@
       "url": "https://knivesandstones.com.au",
       "ok": true,
       "products": 244,
-      "ms": 663
+      "ms": 400
     },
     {
       "id": "carbon-knife-co",
@@ -23,7 +23,7 @@
       "url": "https://carbonknifeco.com",
       "ok": true,
       "products": 3188,
-      "ms": 5594
+      "ms": 4831
     },
     {
       "id": "strata",
@@ -31,7 +31,7 @@
       "url": "https://strataportland.com",
       "ok": true,
       "products": 3819,
-      "ms": 4568
+      "ms": 3683
     },
     {
       "id": "bernal",
@@ -39,7 +39,7 @@
       "url": "https://bernalcutlery.com",
       "ok": true,
       "products": 5163,
-      "ms": 10968
+      "ms": 5410
     },
     {
       "id": "sugi",
@@ -47,7 +47,7 @@
       "url": "https://sugicutlery.com",
       "ok": true,
       "products": 2628,
-      "ms": 5659
+      "ms": 3503
     },
     {
       "id": "tokushu",
@@ -55,7 +55,7 @@
       "url": "https://tokushuknife.com",
       "ok": true,
       "products": 955,
-      "ms": 3180
+      "ms": 2557
     },
     {
       "id": "sharp-knife-shop",
@@ -63,7 +63,7 @@
       "url": "https://sharpknifeshop.com",
       "ok": true,
       "products": 300,
-      "ms": 885
+      "ms": 440
     },
     {
       "id": "knifewear",
@@ -71,7 +71,7 @@
       "url": "https://knifewear.com",
       "ok": true,
       "products": 249,
-      "ms": 595
+      "ms": 881
     },
     {
       "id": "district-cutlery",
@@ -79,7 +79,7 @@
       "url": "https://www.districtcutlery.com",
       "ok": true,
       "products": 330,
-      "ms": 676
+      "ms": 548
     },
     {
       "id": "coutelier",
@@ -87,7 +87,7 @@
       "url": "https://couteliernola.com",
       "ok": true,
       "products": 1165,
-      "ms": 2578
+      "ms": 1171
     },
     {
       "id": "eating-tools",
@@ -95,7 +95,7 @@
       "url": "https://www.eatingtools.com",
       "ok": true,
       "products": 1098,
-      "ms": 2065
+      "ms": 2954
     },
     {
       "id": "modern-cooking",
@@ -103,7 +103,7 @@
       "url": "https://www.moderncooking.com",
       "ok": true,
       "products": 508,
-      "ms": 1680
+      "ms": 1463
     },
     {
       "id": "tetogi",
@@ -111,7 +111,7 @@
       "url": "https://tetogi.com",
       "ok": true,
       "products": 2177,
-      "ms": 3075
+      "ms": 6358
     },
     {
       "id": "oishya",
@@ -119,7 +119,7 @@
       "url": "https://oishya.com",
       "ok": true,
       "products": 53,
-      "ms": 6898
+      "ms": 6634
     },
     {
       "id": "ai-and-om",
@@ -127,7 +127,7 @@
       "url": "https://aiandomknives.com",
       "ok": true,
       "products": 1021,
-      "ms": 4903
+      "ms": 2427
     },
     {
       "id": "town-cutler",
@@ -135,7 +135,7 @@
       "url": "https://www.towncutler.com",
       "ok": true,
       "products": 203,
-      "ms": 453
+      "ms": 294
     },
     {
       "id": "homebutcher",
@@ -143,7 +143,7 @@
       "url": "https://homebutcher.com",
       "ok": true,
       "products": 1133,
-      "ms": 1981
+      "ms": 1196
     },
     {
       "id": "kitchen-provisions",
@@ -151,7 +151,7 @@
       "url": "https://www.kitchenprovisions.co.uk",
       "ok": true,
       "products": 270,
-      "ms": 1087
+      "ms": 890
     },
     {
       "id": "bryan-raquin-direct",
@@ -159,7 +159,7 @@
       "url": "https://www.bryanraquin.com",
       "ok": true,
       "products": 80,
-      "ms": 871
+      "ms": 466
     },
     {
       "id": "jns",
@@ -167,7 +167,7 @@
       "url": "https://www.japanesenaturalstones.com",
       "ok": true,
       "products": 6735,
-      "ms": 34688
+      "ms": 30404
     },
     {
       "id": "hitohira-japan-com",
@@ -175,15 +175,15 @@
       "url": "https://hitohira-japan.com",
       "ok": true,
       "products": 6143,
-      "ms": 11915
+      "ms": 9970
     },
     {
       "id": "shirasagistore-com",
       "name": "shirasagistore.com",
       "url": "https://shirasagistore.com",
       "ok": true,
-      "products": 1637,
-      "ms": 43161
+      "products": 1643,
+      "ms": 43307
     },
     {
       "id": "staysharpmtl-com",
@@ -191,7 +191,7 @@
       "url": "https://staysharpmtl.com",
       "ok": true,
       "products": 2041,
-      "ms": 4278
+      "ms": 4024
     },
     {
       "id": "bernalcutleryshop-com",
@@ -200,7 +200,7 @@
       "ok": false,
       "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "products": 0,
-      "ms": 5273
+      "ms": 5401
     },
     {
       "id": "curacook-com",
@@ -208,7 +208,7 @@
       "url": "https://curacook.com",
       "ok": true,
       "products": 2293,
-      "ms": 54207
+      "ms": 55909
     }
   ],
   "hits": [
@@ -6582,8 +6582,8 @@
         "handle": "takada-no-hamono-silver-3-suiboku-gyuto-210mm-wood-act",
         "url": "https://tetogi.com/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-wood-act",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0616/3539/5817/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-wood-handle-850909.jpg?v=1771519157",
-        "priceMin": 444,
-        "priceMax": 444,
+        "priceMin": 445,
+        "priceMax": 445,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10920,8 +10920,10 @@
         "handle": "takada-no-hamono-ginsan-suiboku-nakiri-180-mm-bois-rose",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-ginsan-suiboku-nakiri-180-mm-bois-rose",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/files/TakadanoHamonoGinsanSuibokuNakiri180mmBoisRose_1.jpg?v=1690401116",
-        "priceMin": 463,
-        "priceMax": 463,
+        "priceMin": 393,
+        "priceMax": 393,
+        "compareAtMax": 463,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10943,8 +10945,10 @@
         "handle": "takada-no-hamono-ginsan-hh-gyuto-210-mm-bois-de-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-ginsan-hh-gyuto-210-mm-bois-de-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/files/TakadanoHamonoGinsanHHGyuto210mmBoisdeHo_1.jpg?v=1690402437",
-        "priceMin": 306,
-        "priceMax": 306,
+        "priceMin": 260,
+        "priceMax": 260,
+        "compareAtMax": 306,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10966,8 +10970,10 @@
         "handle": "takada-no-hamono-shirogami-2-suiboku-petty-135mm-ho-wood",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-shirogami-2-suiboku-petty-135mm-ho-wood",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/B4EAD525-D9E9-4B0B-BD91-F576C00A4793.jpg?v=1667855516",
-        "priceMin": 242,
-        "priceMax": 242,
+        "priceMin": 206,
+        "priceMax": 206,
+        "compareAtMax": 242,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -10989,8 +10995,10 @@
         "handle": "takada-no-hamono-aogami-1-hh-sujihiki-270mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-aogami-1-hh-sujihiki-270mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/3FF0A2F3-E6C0-4BF0-B379-D4F73C4B50FA.jpg?v=1666800887",
-        "priceMin": 306,
-        "priceMax": 306,
+        "priceMin": 260,
+        "priceMax": 260,
+        "compareAtMax": 306,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11012,8 +11020,10 @@
         "handle": "takada-no-hamono-mizu-honyaki-shirogami-2-kiritsuke-gyuto-180mm-ebene",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-mizu-honyaki-shirogami-2-kiritsuke-gyuto-180mm-ebene",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/4A8792DD-1635-40E9-8E14-6D425BF0A346.jpg?v=1666798940",
-        "priceMin": 1067,
-        "priceMax": 1067,
+        "priceMin": 907,
+        "priceMax": 907,
+        "compareAtMax": 1067,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11035,8 +11045,10 @@
         "handle": "takada-no-hamono-aogami-1-suiboku-nakiri-180mm-bois-de-rose",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-aogami-1-suiboku-nakiri-180mm-bois-de-rose",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/20113EE3-B696-4160-8A1F-642662A46FB8.jpg?v=1666798533",
-        "priceMin": 392,
-        "priceMax": 392,
+        "priceMin": 333,
+        "priceMax": 333,
+        "compareAtMax": 392,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11058,8 +11070,10 @@
         "handle": "takada-no-hamono-silver-3-suiboku-petty-135mm-bois-de-rose-extra-thin",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-silver-3-suiboku-petty-135mm-bois-de-rose-extra-thin",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/AFF0802F-6C8C-4484-AD8E-A2EE2415D5BE.jpg?v=1666798252",
-        "priceMin": 249,
-        "priceMax": 249,
+        "priceMin": 212,
+        "priceMax": 212,
+        "compareAtMax": 249,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11081,8 +11095,10 @@
         "handle": "takada-no-hamono-silver-3-suiboku-gyuto-210mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/7794206B-4930-4E57-B6F7-0131C44EB130.jpg?v=1666798243",
-        "priceMin": 360,
-        "priceMax": 360,
+        "priceMin": 306,
+        "priceMax": 306,
+        "compareAtMax": 360,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11104,8 +11120,10 @@
         "handle": "takada-no-hamono-aogami-1-suiboku-santoku-180mm-bois-de-rose",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-aogami-1-suiboku-santoku-180mm-bois-de-rose",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/643F6C09-F8C8-481E-ADDB-7D7C7A728AFA.jpg?v=1666797879",
-        "priceMin": 370,
-        "priceMax": 370,
+        "priceMin": 315,
+        "priceMax": 315,
+        "compareAtMax": 370,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11127,8 +11145,10 @@
         "handle": "takada-no-hamono-silver-3-suiboku-gyuto-210mm-bois-de-rose-extra-thin",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-silver-3-suiboku-gyuto-210mm-bois-de-rose-extra-thin",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/E4C4E0CF-4820-4741-B9B3-CF8682A21DE3.jpg?v=1666797868",
-        "priceMin": 413,
-        "priceMax": 413,
+        "priceMin": 351,
+        "priceMax": 351,
+        "compareAtMax": 413,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11150,8 +11170,10 @@
         "handle": "takada-no-hamono-aogami-1-hh-petty-135mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-aogami-1-hh-petty-135mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/8A868F38-4862-4DE8-90FB-D677D7AC7DEC.jpg?v=1666797857",
-        "priceMin": 210,
-        "priceMax": 210,
+        "priceMin": 179,
+        "priceMax": 179,
+        "compareAtMax": 210,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11173,8 +11195,10 @@
         "handle": "takada-no-hamono-aogami-1-suiboku-petty-135mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-aogami-1-suiboku-petty-135mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/1D4421C3-3089-48B4-A492-C3C0D11BF36F.jpg?v=1666797110",
-        "priceMin": 260,
-        "priceMax": 260,
+        "priceMin": 221,
+        "priceMax": 221,
+        "compareAtMax": 260,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11196,8 +11220,10 @@
         "handle": "takada-no-hamono-aogami-1-suiboku-gyuto-210mm-rose",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-aogami-1-suiboku-gyuto-210mm-rose",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/1F59D4D6-E665-43AA-840D-45B74F6DC4C4.jpg?v=1666797100",
-        "priceMin": 417,
-        "priceMax": 417,
+        "priceMin": 354,
+        "priceMax": 354,
+        "compareAtMax": 416,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11219,8 +11245,10 @@
         "handle": "takada-no-hamono-shirogami-1-suiboku-nakiri-180mm-rose",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-shirogami-1-suiboku-nakiri-180mm-rose",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/23857F0B-874E-496A-BC90-CB133FA2AF4F.jpg?v=1666797089",
-        "priceMin": 388,
-        "priceMax": 388,
+        "priceMin": 330,
+        "priceMax": 330,
+        "compareAtMax": 388,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11242,8 +11270,10 @@
         "handle": "takada-no-hamono-aogami-1-suiboku-petty-135mm-bois-de-rose",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-aogami-1-suiboku-petty-135mm-bois-de-rose",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/240D246B-87D2-4A6D-A291-58ADE3209700.jpg?v=1666796508",
-        "priceMin": 264,
-        "priceMax": 264,
+        "priceMin": 224,
+        "priceMax": 224,
+        "compareAtMax": 264,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11265,8 +11295,10 @@
         "handle": "takada-no-hamono-shirogami-1-suiboku-gyuto-240mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-shirogami-1-suiboku-gyuto-240mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/5860A2BB-6B03-4C12-8BBC-F3FE72045A9E.jpg?v=1666796046",
-        "priceMin": 431,
-        "priceMax": 431,
+        "priceMin": 366,
+        "priceMax": 366,
+        "compareAtMax": 431,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11288,8 +11320,10 @@
         "handle": "takada-no-hamono-aogami-1-suiboku-sujihiki-300mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-aogami-1-suiboku-sujihiki-300mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/DE679225-E4EC-4678-8569-EB607A904521.jpg?v=1666796034",
-        "priceMin": 466,
-        "priceMax": 466,
+        "priceMin": 396,
+        "priceMax": 396,
+        "compareAtMax": 466,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11311,8 +11345,10 @@
         "handle": "takada-no-hamono-shirogami-2-hh-bunka-170mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-shirogami-2-hh-bunka-170mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/55C03509-021C-41DF-8166-FF62F2AF9ABB.jpg?v=1666794465",
-        "priceMin": 257,
-        "priceMax": 257,
+        "priceMin": 218,
+        "priceMax": 218,
+        "compareAtMax": 256,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11334,8 +11370,10 @@
         "handle": "takada-no-hamono-shirogami-2-hh-sujihiki-270mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-shirogami-2-hh-sujihiki-270mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/D4E11635-C8AB-4664-BE39-A4215E6255AC.jpg?v=1666794310",
-        "priceMin": 274,
-        "priceMax": 274,
+        "priceMin": 233,
+        "priceMax": 233,
+        "compareAtMax": 274,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11357,8 +11395,10 @@
         "handle": "takada-no-hamono-silver-3-suiboku-nakiri-180mm-bois-de-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-silver-3-suiboku-nakiri-180mm-bois-de-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/DSC_0960-scaled.jpg?v=1666793606",
-        "priceMin": 374,
-        "priceMax": 374,
+        "priceMin": 318,
+        "priceMax": 318,
+        "compareAtMax": 374,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11380,8 +11420,10 @@
         "handle": "takada-no-hamono-silver-3-hh-reika-santoku-210mm-bois-de-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-silver-3-hh-reika-santoku-210mm-bois-de-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/products-DSC_0969-scaled.jpg?v=1666792065",
-        "priceMin": 392,
-        "priceMax": 392,
+        "priceMin": 333,
+        "priceMax": 333,
+        "compareAtMax": 392,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -11403,8 +11445,10 @@
         "handle": "takada-no-hamono-white-2-hh-santoku-135mm-bois-de-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-white-2-hh-santoku-135mm-bois-de-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/products-DSC_1002-scaled.jpg?v=1666792052",
-        "priceMin": 235,
-        "priceMax": 235,
+        "priceMin": 200,
+        "priceMax": 200,
+        "compareAtMax": 235,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
@@ -12128,8 +12172,10 @@
         "handle": "takada-no-hamono-shirogami-1-suiboku-gyuto-240mm-ho",
         "url": "https://staysharpmtl.com/products/takada-no-hamono-shirogami-1-suiboku-gyuto-240mm-ho",
         "imageUrl": "https://cdn.shopify.com/s/files/1/0622/8600/4398/products/5860A2BB-6B03-4C12-8BBC-F3FE72045A9E.jpg?v=1666796046",
-        "priceMin": 431,
-        "priceMax": 431,
+        "priceMin": 366,
+        "priceMax": 366,
+        "compareAtMax": 431,
+        "salePct": 15,
         "available": false,
         "variantsAvailable": 0,
         "variantsTotal": 1,
